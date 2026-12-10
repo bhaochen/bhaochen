@@ -16,56 +16,54 @@ I focus on:
 - Agent systems and tool-augmented AI
 - Multimodal interaction with voice, vision, and real-time experiences
 
-## Start Here
+## Publication
 
-- 🧭 **[Codev](https://github.com/bhaochen/codev)** — Full-featured agentic coding workspace with ToolSearch, SubAgent Swarm, and auto-compact context management
-- 🧪 **[Coder](https://github.com/bhaochen/coder)** — Bare coding-agent harness for terminal-native agent research and training
-- 🧠 **[Qorix](https://github.com/bhaochen/qorix)** — LLM post-training framework for reasoning and agentic RL
+[Dual-Loop Agent Specialization: Co-Adapting Policy Weights and Harness Workspace](https://arxiv.org/pdf/2611.25380v2)
 
-## Current Projects
+[Beyond Reweighting: Architectural Post-Training for Reasoning LLMs](https://arxiv.org/pdf/2612.02014)
 
-### Agent / LLM
+[Asynchronous Executor and Advisor Optimization for Trading Agent](https://arxiv.org/pdf/2612.02014)
 
-- 🧭 **[Codev](https://github.com/bhaochen/codev)** — Full-featured agentic coding workspace with search, browser control, coding, voice, and long-session continuity
-- 🤖 **[Codev Studio](https://github.com/bhaochen/codev-studio)** — Desktop home for your Codev coding agents. Terminals front and center, editor when you need it
-- 🧪 **[Coder](https://github.com/bhaochen/coder)** — Bare coding-agent harness for agent research and training
-- 🗂️ **[Exev](https://github.com/bhaochen/exev)** — Agent experience observatory for evaluation, replay, and training
-- 🧠 **[Qorix](https://github.com/bhaochen/qorix)** — LLM post-training framework for reasoning and agentic RL
-- 🔭 **[Qorix UI](https://github.com/bhaochen/qorix-ui)** — Real-time dashboard for RL training, rollout inspection, and evaluation
+[Partial Multi-View Clustering via Meta-Learning and Contrastive Feature Alignment](https://arxiv.org/abs/2411.09758v1)
 
-### Multimodal / Voice
-
-- 🧠 **[Omni](https://github.com/bhaochen/omni)** — Multimodal LLM framework for training and real-time voice/video interaction
-- 🎙️ **[Duplex](https://github.com/bhaochen/omni)** — Real-time full-duplex voice and generative avatar interactions
-- 🌸 **[Ani](https://github.com/bhaochen/ani)** — AI desktop companion with immersive scenes, video interaction, and natural voice conversation
-
-### Model / Systems
-
-- ⚡ **[Flash Linear Attention](https://github.com/bhaochen/flash-linear-attention)** — Hardware-efficient implementations of modern sequence models and attention architectures
-- 🔧 **[TileLang](https://github.com/bhaochen/tilelang)** — Pythonic DSL for high-performance GPU and accelerator kernels
-- 📚 **[CS336](https://github.com/bhaochen/cs336)** — Hands-on implementation of language models from tokenization to RL
-- 🐍 **[KerasX](https://github.com/bhaochen/kerasx)** — Hands-on exploration of Keras and deep learning
-
-### Developer Tools / Experiments
-
-- 📋 **[Ncopy](https://github.com/bhaochen/ncopy)** — Local agent for sending anything to AI chat without copying
-- 🧩 **[Typex](https://github.com/bhaochen/typex)** — Explore modern TypeScript development from React to AI agents
-
-### Contributed
+## Contributed
 
 - 🤖 **[flash-linear-attention](https://github.com/fla-org/flash-linear-attention)** 
   ![GitHub stars](https://img.shields.io/github/stars/fla-org/flash-linear-attention?style=social)
   — Efficient implementations for emerging model architectures.
   - **MomentumDeltaNet**[#1208](https://github.com/fla-org/flash-linear-attention/pull/1208) *(ICML 2026)* — dual-state [S, M] reference impl, chunked & fused-recurrent paths, backward-state grads, and full fwd/bwd parity tests.
 
-### Publication
+<details>
+<summary>📦 Legacy Projects</summary>
 
-[Dual-Loop Agent Specialization: Co-Adapting Policy Weights and Harness Workspace](https://arxiv.org/pdf/2611.25380v2)
+## Agent / LLM
 
-[Beyond Reweighting: Architectural Post-Training for Reasoning LLMs](https://arxiv.org/pdf/2612.02014)
+- 🧭 **[Codev](https://github.com/bhaochen/codev)** — Full-featured agentic coding workspace with search, browser control, coding, voice, and long-session continuity
+- 🤖 **[Codev Studio](https://github.com/bhaochen/codev-studio)** — Desktop home for your Codev coding agents.
+- 🧪 **[Coder](https://github.com/bhaochen/coder)** — Bare coding-agent harness for agent research and training
+- 🗂️ **[Exev](https://github.com/bhaochen/exev)** — Agent experience observatory for evaluation, replay, and training
+- 🧠 **[Qorix](https://github.com/bhaochen/qorix)** — LLM post-training framework for reasoning and agentic RL
+- 🔭 **[Qorix UI](https://github.com/bhaochen/qorix-ui)** — Real-time dashboard for RL training, rollout inspection, and evaluation
 
-[Partial Multi-View Clustering via Meta-Learning and Contrastive Feature Alignment](https://arxiv.org/abs/2411.09758v1)
+## Multimodal / Voice
 
+- 🧠 **[Omni](https://github.com/bhaochen/omni)** — Multimodal LLM framework for training and real-time voice/video interaction
+- 🎙️ **[Duplex](https://github.com/bhaochen/omni)** — Real-time full-duplex voice and generative avatar interactions
+- 🌸 **[Ani](https://github.com/bhaochen/ani)** — AI desktop companion with immersive scenes, video interaction, and natural voice conversation
+
+## Model / Systems
+
+- ⚡ **[Flash Linear Attention](https://github.com/bhaochen/flash-linear-attention)** — Hardware-efficient implementations of modern sequence models and attention architectures
+- 🔧 **[TileLang](https://github.com/bhaochen/tilelang)** — Pythonic DSL for high-performance GPU and accelerator kernels
+- 📚 **[CS336](https://github.com/bhaochen/cs336)** — Hands-on implementation of language models from tokenization to RL
+- 🐍 **[KerasX](https://github.com/bhaochen/kerasx)** — Hands-on exploration of Keras and deep learning
+
+## Developer Tools / Experiments
+
+- 📋 **[Ncopy](https://github.com/bhaochen/ncopy)** — Local agent for sending anything to AI chat without copying
+- 🧩 **[Typex](https://github.com/bhaochen/typex)** — Explore modern TypeScript development from React to AI agents
+
+</details>
 ## GitHub Activity
 
 ![GitHub Contribution Graph](https://gitlyy.vercel.app/api/contribution?username=bhaochen&hide_border=true)

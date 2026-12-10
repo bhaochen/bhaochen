@@ -61,7 +61,9 @@ I focus on:
 ### Publication
 
 [Dual-Loop Agent Specialization: Co-Adapting Policy Weights and Harness Workspace](https://arxiv.org/pdf/2611.25380v2)
+
 [Beyond Reweighting: Architectural Post-Training for Reasoning LLMs](https://arxiv.org/pdf/2612.02014)
+
 [Partial Multi-View Clustering via Meta-Learning and Contrastive Feature Alignment](https://arxiv.org/abs/2411.09758v1)
 
 ## GitHub Activity

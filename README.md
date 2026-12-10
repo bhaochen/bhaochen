@@ -12,7 +12,7 @@ Building intelligent AI systems that bridge models, agents, and human experience
 
 I focus on:
 - Efficient LLM architectures and attention mechanisms
-- Post-training algorithms (SFT, DPO, GRPO, RLHF)
+- Post-training algorithms (SFT, DPO, GRPO, RLHF, SAO)
 - Agent systems and tool-augmented AI
 - Multimodal interaction with voice, vision, and real-time experiences
 

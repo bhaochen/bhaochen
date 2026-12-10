@@ -64,6 +64,7 @@ I focus on:
 - 🧩 **[Typex](https://github.com/bhaochen/typex)** — Explore modern TypeScript development from React to AI agents
 
 </details>
+
 ## GitHub Activity
 
 ![GitHub Contribution Graph](https://gitlyy.vercel.app/api/contribution?username=bhaochen&hide_border=true)
